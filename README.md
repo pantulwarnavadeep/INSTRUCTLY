@@ -17,6 +17,7 @@
 - Microsoft PowerPoint installed
 - Microphone (for voice commands)
 - Windows OS (required for UI automation)
+- google api key(get it from google ai studio)
 
 ### Installation
 
