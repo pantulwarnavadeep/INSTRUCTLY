@@ -143,7 +143,9 @@ SPDX-License-Identifier: Apache-2.0
 
 ## 👥 Team
 - **Rishikesh** - Project Lead & Developer
-
+- **G.Akhil sreevathsava** - Full stack Developer
+- **P.Navadeep** - UI/UX Developer
+- **M.Jeevan** - Desiginer
 ---
 
 *Built with ❤️ for making software learning more interactive and intuitive!*
