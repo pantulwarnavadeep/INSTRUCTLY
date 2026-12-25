@@ -142,10 +142,10 @@ This project is licensed under the Apache License, Version 2.0. See the [LICENSE
 SPDX-License-Identifier: Apache-2.0
 
 ## 👥 Team
-- **Rishikesh** - Project Lead & Developer
+- **Navadeep Pantulwar** - Project Lead & Developer
 - **G.Akhil sreevathsava** - Full stack Developer
-- **P.Navadeep** - UI/UX Developer
-- **M.Jeevan** - Desiginer
+- **M.Jeevan** - UI/UX Developer
+- **Rishikesh** - Testing
 ---
 
 *Built with ❤️ for making software learning more interactive and intuitive!*
